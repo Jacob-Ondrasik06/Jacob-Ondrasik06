@@ -26,6 +26,7 @@ In a separate **Grok and Codex workflow**, I organized 25 role definitions into 
 
 | Related build | Design choice |
 | --- | --- |
+| Desk Glass | A Windows Electron interface for Codex projects. It lists threads, tracks active work and supports starting, resuming and interrupting a task. I added a separate read-only path for voice requests. |
 | Mission Control | A Python desktop interface streams agent output from a background thread, supports stopping a run and keeps SQLite history. |
 | Local task handoffs | A validator checks a structured request before local work begins. The receiving project records a result for the originating role to verify. |
 | Daily Command Center | A local task list produces a daily focus brief from JSON without requiring mail or calendar access. |
@@ -51,12 +52,18 @@ I built and administer a home lab using Proxmox VE, Linux VMs and containers, Do
 
 | Related build | Work involved |
 | --- | --- |
+| OpenClaw integration | I wrote Windows PowerShell tools to test a private API on a Proxmox server and send structured tasks to an agent through a tunnel. |
 | Self-hosted AI | Container configuration, model and context-window comparisons, local document checks and backup scripts. |
 | Game server hosting | Java and Bedrock server environments, service management, status checks, update tooling and separate backup copies. |
 | Home dashboard and voice experiments | Tablet views and device status checks. I prototyped a voice bridge. A complete wake-word-to-assistant path remains experimental. |
 | Shift calendar sync | A Python service parses schedule messages, records processed IDs in SQLite and limits Outlook updates to events it created. |
 | Windows file inventory | PowerShell and Python utilities inventory drives, generate review reports and compare files during migrations. |
 | [SecureScout](https://github.com/Jacob-Ondrasik06/securescout) | A Flask reporting prototype. I worked on readable findings, false positives and separating results from optional email delivery. |
+
+### Document and data tools
+
+* **PDF evidence library.** I built a local SQLite catalog and Python tools to extract tables, link review notes to page evidence and check file identity. A coverage check can flag a missing reference. It still takes a person to decide whether the underlying work is correct.
+* **CSV reconciliation.** I wrote tools to normalize dates, names and decimal amounts and flag records missing a category. I keep the source records and business details private.
 
 ## Paper trading and data
 
@@ -99,13 +106,20 @@ I use AI to help plan edits and write tools for timing, compositing and review. 
 
 I use Python, OpenCV, FFmpeg, audio stems and timeline tools for these studies. Other experiments include selective color work on night photography, camera movement and transition comparisons. The public example uses drawn shapes and measured motion.
 
+### Motorcycle photography and 3D design
+
+[Motorcycle Photo Editor](https://github.com/Jacob-Ondrasik06/motorcycle-photo-editor) is a standalone Python tool with four grading profiles. It builds a soft subject mask using detail, color and framing, then adjusts the subject and background separately. I included side-by-side and split previews so I can spot a poor mask. The public version preserves earlier exports when the same image is processed twice.
+
+I also wrote a **parametric flyscreen generator** for a motorcycle design study. The Python code builds a curved mesh, exports an STL and draws a scaled SVG template. I created a browser viewer to inspect the shape. The mounting points are placeholders and the design has no verified road fit.
+
 ### Motion graphics, voice and print
 
+* **Camera Tricks.** I made two short animated explainers about wheels appearing to turn backward and rolling shutters bending fan blades. I scripted the scenes, timed narration and captions, and checked the rendered wheel motion by sampling the repeated pattern across frames.
 * **Unpacked in Motion.** I built a graphic that turns a purchase price into hours of pay, inserts it into vertical footage and returns to the source on a frame boundary. I also worked on local narration with Kokoro and timing checks for voice revisions.
 * **Sunny Gate Studio.** I used Python to assemble a 20-book coloring series with scene variations, cover layouts, review sheets and print files. This was a production and quality-control project. Preparing the files is separate from publishing or selling the books.
 
 ## Learning projects
 
-I’ve also worked with SQL queries and relational datasets, Python file handling and a small menu application, Java exercises, and networking labs. Course submissions, third-party source, private footage, account records and deployment details stay outside this collection.
+I’ve also worked with SQL queries and relational datasets, Python file handling, a small café menu application, Java Swing exercises and networking labs. For a group study tracker, my part was the reporting logic that totals time by subject and identifies the most studied subject. Course submissions, third-party source, private footage, account records and deployment details stay outside this collection.
 
 [Back to the demos](https://jacob-ondrasik06.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/jacob-ondrasik/)
