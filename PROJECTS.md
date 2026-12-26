@@ -4,7 +4,31 @@ I’m Jacob Ondrasik, a Cybersecurity Analytics & Operations student at Penn Sta
 
 [Interactive demos](https://jacob-ondrasik06.github.io/) · [Profile](https://github.com/Jacob-Ondrasik06) · [LinkedIn](https://www.linkedin.com/in/jacob-ondrasik/)
 
-[AI and automation](#ai-and-automation) · [Servers and IT](#servers-and-it) · [Trading and data](#paper-trading-and-data) · [Video and design](#video-and-design) · [Learning projects](#learning-projects)
+[Business tools](#business-tools) · [AI and automation](#ai-and-automation) · [Servers and IT](#servers-and-it) · [Trading and data](#paper-trading-and-data) · [Video and design](#video-and-design) · [Learning projects](#learning-projects)
+
+## Business tools
+
+### Quote Queue
+
+[Open the review queue](https://jacob-ondrasik06.github.io/quote-queue/) · [Source and tests](https://github.com/Jacob-Ondrasik06/quote-queue) · [Sample file](https://github.com/Jacob-Ondrasik06/quote-queue/blob/main/sample.csv)
+
+An estimate can look overdue even though another row says the customer opted out. I check the entire file for contact restrictions and repeated IDs before ranking a single row. Changing the order of the rows can’t turn a blocked name into an eligible one. The browser and the Node.js command line use the same rules.
+
+In the fictional ten-row example, the five-day rule makes three drafts available. Three records need checking, one needs more time and three are excluded. A person must approve each draft before export. Editing a draft cancels its approval. The tool cannot know what happened after the file was exported, recognize every customer alias or send email.
+
+### Workflow Payback
+
+[Try the calculator](https://jacob-ondrasik06.github.io/workflow-payback/) · [Model](https://github.com/Jacob-Ondrasik06/workflow-payback/blob/main/model.mjs) · [Boundary tests](https://github.com/Jacob-Ondrasik06/workflow-payback/blob/main/test/model.test.mjs)
+
+To decide whether a change is worth building, I compare the time the old process takes with the time the new one takes after review. The model discounts minutes that can’t be reused and includes both the initial build and monthly upkeep. It finds the smallest monthly workload that covers a year of modeled costs. Tests check the result one task below that point as well as at the threshold.
+
+In one example, four reports a month take 25 fewer minutes each, but the monthly value of those minutes falls short of the running cost. The estimate assumes constant workload and costs. Whether the business saves cash depends on how it uses the time.
+
+### How I would run a paid pilot
+
+I’d start with one repetitive task and an anonymized batch. The owner and I would agree on examples that must pass, including cases where the tool must stop. We’d compare elapsed time and corrections against the existing process, then decide whether it’s worth expanding. Optional support can cover changed spreadsheet columns, rule updates and troubleshooting.
+
+[Read the one-page pilot outline](https://jacob-ondrasik06.github.io/Jacob-Ondrasik-Quote-Pilot.pdf) · [Describe a workflow on LinkedIn](https://www.linkedin.com/in/jacob-ondrasik/)
 
 ## AI and automation
 
