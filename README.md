@@ -1,10 +1,20 @@
 # Jacob Ondrasik
 
-I build software for small teams that spend too much time sorting spreadsheets and checking repetitive work. I study **Cybersecurity Analytics & Operations at Penn State**, run a Proxmox home lab and build AI tools with human review.
+I study **Cybersecurity Analytics & Operations at Penn State**. I build tools that help small teams review automated work, trace decisions back to the evidence and catch mistakes before a file goes out. I also run a Proxmox home lab.
 
-**[Open my portfolio](https://jacob-ondrasik06.github.io/)** · [Project notebook](https://github.com/Jacob-Ondrasik06/Jacob-Ondrasik06/blob/main/PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/jacob-ondrasik/)
+[Portfolio](https://jacob-ondrasik06.github.io/) · [Project notebook](https://github.com/Jacob-Ondrasik06/Jacob-Ondrasik06/blob/main/PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/jacob-ondrasik/)
 
-## Two tools you can try now
+## Receipt Gap
+
+**The export log arrived first. Did someone skip approval?** I built a browser replay and a Python auditor to answer that question for a specific draft, workspace and point in time.
+
+[![Approval happened at 4 seconds and appeared at 26. Export happened at 8 seconds and appeared at 10. Replay the fictional example.](receipt-gap.svg)](https://jacob-ondrasik06.github.io/receipt-gap/)
+
+**[Replay the case](https://jacob-ondrasik06.github.io/receipt-gap/)** · [Find the two-word edit](https://jacob-ondrasik06.github.io/receipt-gap/#edit) · [Source and tests](https://github.com/Jacob-Ondrasik06/receipt-gap)
+
+In a [SQLite experiment](https://jacob-ondrasik06.github.io/receipt-gap/#timing), one polling query missed **114 of 240 synthetic records**. I tested why it happened, where a second query could still fail and how to resume after the reader stops mid-write.
+
+## Tools for small teams
 
 **[Quote Queue](https://jacob-ondrasik06.github.io/quote-queue/)** · [JavaScript and Node.js source](https://github.com/Jacob-Ondrasik06/quote-queue)
 

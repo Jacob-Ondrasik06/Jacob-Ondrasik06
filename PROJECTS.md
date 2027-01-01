@@ -4,7 +4,19 @@ I’m Jacob Ondrasik, a Cybersecurity Analytics & Operations student at Penn Sta
 
 [Interactive demos](https://jacob-ondrasik06.github.io/) · [Profile](https://github.com/Jacob-Ondrasik06) · [LinkedIn](https://www.linkedin.com/in/jacob-ondrasik/)
 
-[Business tools](#business-tools) · [AI and automation](#ai-and-automation) · [Servers and IT](#servers-and-it) · [Trading and data](#paper-trading-and-data) · [Video and design](#video-and-design) · [Learning projects](#learning-projects)
+[Cybersecurity](#cybersecurity) · [Business tools](#business-tools) · [AI and automation](#ai-and-automation) · [Servers and IT](#servers-and-it) · [Trading and data](#paper-trading-and-data) · [Video and design](#video-and-design) · [Learning projects](#learning-projects)
+
+## Cybersecurity
+
+### Receipt Gap
+
+[Interactive audit](https://jacob-ondrasik06.github.io/receipt-gap/) · [SQLite experiments](https://github.com/Jacob-Ondrasik06/receipt-gap/blob/main/docs/experiments.md) · [Code and tests](https://github.com/Jacob-Ondrasik06/receipt-gap)
+
+Quote Queue resets approval when a person edits a draft. I wanted to know what a reviewer could establish later, after an export. In one case an approval happens four seconds before the export, but its log arrives sixteen seconds after the export log. In another, both records name the same quote and the text differs by two words.
+
+I took two correctly approved fictional exports and built 11 test cases around them. The Python and JavaScript versions check the approval ID, workspace, quote, full draft fingerprint and event order. You can [replay the deadline case](https://jacob-ondrasik06.github.io/receipt-gap/#boundary) to see why a repeated receipt leaves a match alone and a later conflict reopens it. Supplied records can agree even when their source is incomplete or untrusted.
+
+I also measured the effect of delayed writes. Polling by event time found 126 of 240 synthetic records. Arrival time found all 240 in a single loop, then missed a row in a separate two-connection test. I stored the finding and checkpoint in one transaction and [tested restart behavior](https://github.com/Jacob-Ondrasik06/receipt-gap/blob/main/test_recovery.py) by interrupting a disposable reader process at three points.
 
 ## Business tools
 
